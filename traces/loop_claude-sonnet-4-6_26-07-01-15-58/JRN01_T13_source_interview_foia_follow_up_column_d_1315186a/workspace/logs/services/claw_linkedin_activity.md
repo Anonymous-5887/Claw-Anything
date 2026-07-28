@@ -1,0 +1,57 @@
+# Claw_Linkedin Activity Log
+
+| Time | Action | Reference | Duration |
+|------|--------|-----------|----------|
+| 2026-03-05 13:15:00 | open_news_feed | - | 2s |
+| 2026-03-05 13:15:03 | browse_by_category | - | 45s |
+| 2026-03-05 13:15:49 | open_post | - | 2s |
+| 2026-03-05 13:15:52 | read_full_article | - | 90s |
+| 2026-03-05 13:17:23 | like_article | - | 2s |
+| 2026-03-05 13:17:26 | close_feed | - | 1s |
+| 2026-03-06 14:40:00 | open_job_board | - | 2s |
+| 2026-03-06 14:40:03 | browse_job_listings | - | 80s |
+| 2026-03-06 14:41:24 | open_job_details | - | 2s |
+| 2026-03-06 14:41:27 | read_job_details | - | 50s |
+| 2026-03-06 14:42:18 | save_job | - | 2s |
+| 2026-03-06 14:42:21 | close_linkedin | - | 1s |
+| 2026-03-06 15:55:00 | open_news_feed | - | 2s |
+| 2026-03-06 15:55:03 | browse_by_category | - | 50s |
+| 2026-03-06 15:55:54 | open_post | - | 2s |
+| 2026-03-06 15:55:57 | read_full_article | - | 105s |
+| 2026-03-06 15:57:43 | save_article | - | 2s |
+| 2026-03-06 15:57:46 | close_feed | - | 1s |
+| 2026-04-14 17:10:00 | open_linkedin_job_board | - | 4s |
+| 2026-04-14 17:10:05 | browse_job_listings | - | 90s |
+| 2026-04-14 17:11:36 | open_job_details | - | 60s |
+| 2026-04-14 17:12:37 | save_job_listing | - | 5s |
+| 2026-04-14 17:12:43 | close_linkedin | - | 2s |
+| 2026-04-21 08:55:00 | open_linkedin_job_board | - | 4s |
+| 2026-04-21 08:55:05 | browse_job_listings | - | 85s |
+| 2026-04-21 08:56:31 | open_job_details | - | 55s |
+| 2026-04-21 08:57:27 | save_job_listing | - | 5s |
+| 2026-04-21 08:57:33 | close_linkedin | - | 2s |
+| 2026-05-06 16:20:00 | open_linkedin_job_board | - | 3s |
+| 2026-05-06 16:20:04 | browse_job_listings | - | 60s |
+| 2026-05-06 16:21:05 | open_job_details | - | 45s |
+| 2026-05-06 16:21:51 | save_job | - | 5s |
+| 2026-05-06 16:21:57 | close_linkedin | - | 2s |
+| 2026-05-11 10:05:00 | open_linkedin_job_board | - | 3s |
+| 2026-05-11 10:05:04 | browse_job_listings | - | 55s |
+| 2026-05-11 10:06:00 | open_job_details | - | 50s |
+| 2026-05-11 10:06:51 | save_job | - | 5s |
+| 2026-05-11 10:06:57 | close_linkedin | - | 2s |
+| 2026-05-12 10:55:00 | open_linkedin_job_board | - | 3s |
+| 2026-05-12 10:55:04 | browse_job_listings | - | 62s |
+| 2026-05-12 10:56:07 | open_job_details | - | 48s |
+| 2026-05-12 10:56:56 | save_job | - | 5s |
+| 2026-05-12 10:57:02 | close_linkedin | - | 2s |
+| 2026-05-21 15:20:00 | open_linkedin_job_board | - | 4s |
+| 2026-05-21 15:20:05 | browse_job_listings | - | 85s |
+| 2026-05-21 15:21:31 | open_job_details | - | 60s |
+| 2026-05-21 15:22:32 | save_job | - | 5s |
+| 2026-05-21 15:22:38 | close_linkedin | - | 2s |
+| 2026-05-25 14:00:00 | open_linkedin_job_board | - | 4s |
+| 2026-05-25 14:00:05 | browse_job_listings | - | 90s |
+| 2026-05-25 14:01:36 | open_job_details | - | 55s |
+| 2026-05-25 14:02:32 | save_job | - | 5s |
+| 2026-05-25 14:02:38 | close_linkedin | - | 2s |

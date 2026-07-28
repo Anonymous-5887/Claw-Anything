@@ -1,0 +1,18 @@
+{
+  "tasks": 14,
+  "trials_per_task": 3,
+  "pass_hat_3": 3,
+  "pass_at_3": 5,
+  "errored": 0,
+  "errored_trials": 0,
+  "avg_score": 0.5970476190476192,
+  "total_model_input_tokens": 4544961,
+  "total_model_output_tokens": 79539,
+  "total_input_tokens": 4544961,
+  "total_output_tokens": 79539,
+  "total_tokens": 4624500,
+  "total_model_time_s": 2863.919999999999,
+  "total_tool_time_s": 1.2200000000000006,
+  "total_other_time_s": 4.550000000000002,
+  "total_wall_time_s": 2869.6499999999996
+}

@@ -34,6 +34,10 @@ gold_envs/
 *.log
 *.out
 *.jsonl
+# Publish evaluation traces, but never generated runtime configs containing
+# copied credentials.
+!traces/**/*.jsonl
+traces/**/claw-anything.yaml
 paper/
 rebuttal/
 *.pptx

@@ -1,0 +1,56 @@
+# Claw_Feishu Activity Log
+
+| Time | Action | Reference | Duration |
+|------|--------|-----------|----------|
+| 2026-02-27 13:20:00 | open_feishu | - | 2s |
+| 2026-02-27 13:20:03 | navigate_to_group | - | 3s |
+| 2026-02-27 13:20:07 | scroll_messages | - | 55s |
+| 2026-02-27 13:21:03 | close_group | - | 1s |
+| 2026-03-03 16:20:00 | open_feishu | - | 2s |
+| 2026-03-03 16:20:03 | navigate_to_group | - | 3s |
+| 2026-03-03 16:20:07 | scroll_messages | - | 48s |
+| 2026-03-03 16:20:56 | close_group | - | 1s |
+| 2026-03-05 16:45:00 | open_feishu | - | 2s |
+| 2026-03-05 16:45:03 | navigate_to_group | - | 3s |
+| 2026-03-05 16:45:07 | scroll_messages | - | 42s |
+| 2026-03-05 16:45:50 | close_group | - | 1s |
+| 2026-03-09 16:10:00 | open_feishu | - | 2s |
+| 2026-03-09 16:10:03 | navigate_to_group | - | 3s |
+| 2026-03-09 16:10:07 | scroll_messages | - | 52s |
+| 2026-03-09 16:11:00 | close_group | - | 1s |
+| 2026-03-26 13:45:00 | open_feishu | - | 2s |
+| 2026-03-26 13:45:03 | navigate_to_group | - | 5s |
+| 2026-03-26 13:45:09 | scroll_messages | - | 50s |
+| 2026-03-26 13:46:00 | close_group | - | 1s |
+| 2026-03-30 10:55:00 | open_feishu | - | 2s |
+| 2026-03-30 10:55:03 | navigate_to_group | - | 4s |
+| 2026-03-30 10:55:08 | scroll_messages | - | 55s |
+| 2026-03-30 10:56:04 | close_group | - | 1s |
+| 2026-04-15 11:30:00 | open_feishu | - | 3s |
+| 2026-04-15 11:30:04 | navigate_to_work_group | - | 8s |
+| 2026-04-15 11:30:13 | scroll_recent_messages | - | 65s |
+| 2026-04-15 11:31:19 | close_group | - | 2s |
+| 2026-04-17 09:40:00 | open_feishu | - | 3s |
+| 2026-04-17 09:40:04 | navigate_to_work_group | - | 7s |
+| 2026-04-17 09:40:12 | scroll_recent_messages | - | 55s |
+| 2026-04-17 09:41:08 | close_group | - | 2s |
+| 2026-04-20 09:00:00 | open_feishu | - | 3s |
+| 2026-04-20 09:00:04 | navigate_to_work_group | - | 8s |
+| 2026-04-20 09:00:13 | scroll_recent_messages | - | 60s |
+| 2026-04-20 09:01:14 | close_group | - | 2s |
+| 2026-04-22 08:40:00 | open_feishu | - | 3s |
+| 2026-04-22 08:40:04 | navigate_to_work_group | - | 7s |
+| 2026-04-22 08:40:12 | scroll_recent_messages | - | 58s |
+| 2026-04-22 08:41:11 | close_group | - | 2s |
+| 2026-04-24 16:40:00 | open_feishu | - | 3s |
+| 2026-04-24 16:40:04 | navigate_to_work_group | - | 8s |
+| 2026-04-24 16:40:13 | scroll_recent_messages | - | 60s |
+| 2026-04-24 16:41:14 | close_group | - | 2s |
+| 2026-04-28 16:05:00 | open_feishu | - | 3s |
+| 2026-04-28 16:05:04 | navigate_to_work_group | - | 7s |
+| 2026-04-28 16:05:12 | scroll_recent_messages | - | 52s |
+| 2026-04-28 16:06:05 | close_group | - | 2s |
+| 2026-04-29 16:50:00 | open_feishu | - | 3s |
+| 2026-04-29 16:50:04 | navigate_to_work_group | - | 9s |
+| 2026-04-29 16:50:14 | scroll_recent_messages | - | 58s |
+| 2026-04-29 16:51:13 | close_group | - | 2s |
