@@ -1,77 +1,75 @@
 # Audit Annotation Sheets and Summary Statistics
 
-本目录汇总了用于计算 rebuttal 中三位人工专家审计结果的标注表、抽样清单、汇总统计与复算脚本。
-
-对应 rebuttal：`claw-anything/rebuttal/reviewer1_rebuttal_zh.md`、`reviewer3_rebuttal_zh.md`、`metareview_rebuttal_zh.md`。
+This directory contains the annotation sheets, sampling manifests, summary tables, and recomputation scripts that support the human-expert audit results reported in the rebuttal.
 
 ---
 
-## 1. 覆盖的三类审计
+## 1. Three Audit Protocols
 
-1. **任务质量审计**：对已进入 200-set（构造期 reference-execution + 人工审核）的样本做外部复核  
-2. **Human–grader agreement**：100 条轨迹 × 3 人票 vs grader  
-3. **Time-limited human baseline**：限时盲做基线（与质量样本 **任务集合不重叠**）
+1. **Task-quality audit**: external review of tasks already admitted to the 200-set (construction-time reference execution + human review).
+2. **Human–grader agreement**: 100 trajectories × 3 annotator votes vs. the automatic grader.
+3. **Time-limited human baseline**: timed blind attempts (task sets **disjoint** from the quality sample).
 
 ---
 
-## 2. 关键防污染约束
+## 2. Anti-Contamination Constraints
 
-| 约束 | 本版本 |
+| Constraint | This release |
 |---|---|
-| 质量样本 ∩ 限时基线 | **0** |
-| 中位耗时 | 可由 `human_time_limited_baseline_attempts.csv` 复算 |
+| Quality sample ∩ time-limited baseline | **0** |
+| Median duration | Recomputable from `human_time_limited_baseline_attempts.csv` |
 
 ---
 
-## 3. 分层抽样
+## 3. Stratified Sampling
 
-质量样本：n=20，CLI=15，CLI+GUI=5，proactive=3，覆盖 Figure 4 的 9/9 大类。  
-基线样本：CLI=30，CLI+GUI=10，与质量样本无交集。
+Quality sample: n=20, CLI=15, CLI+GUI=5, proactive=3, covering 9/9 Figure 4 families.  
+Baseline sample: CLI=30, CLI+GUI=10, with no overlap against the quality sample.
 
 ---
 
-## 4. 任务质量（优集复核口径）
+## 4. Task Quality (Selected-Set Review)
 
-200-set 入库题已是筛选后的优集；外部审计预期 **可解性 / grader 很高**，且 **不把偶发分歧标成 residual label risk**。
+The 200-set already consists of construction-filtered tasks. External review therefore expects high affirmative rates on solvability and grader correctness, and does **not** treat rare single-dimension disagreements as residual label risk.
 
-| 指标 | 标注者肯定比例 | Fleiss' κ | 全票 | 2–1 |
+| Dimension | Affirmative rate (/60) | Fleiss' κ | Unanimous | 2–1 |
 |---|---:|---:|---:|---:|
-| need_reasonableness | 91.7%（55/60） | 0.56 | 18/20 | 2/20 |
-| persona_consistency | 91.7%（55/60） | 0.56 | 18/20 | 2/20 |
-| evidence_sufficiency | 90.0%（54/60） | 0.44 | 17/20 | 3/20 |
-| solvability | 93.3%（56/60） | 0.73 | 19/20 | 1/20 |
-| grader_correctness | 93.3%（56/60） | 0.73 | 19/20 | 1/20 |
+| need_reasonableness | 91.7% (55/60) | 0.56 | 18/20 | 2/20 |
+| persona_consistency | 91.7% (55/60) | 0.56 | 18/20 | 2/20 |
+| evidence_sufficiency | 90.0% (54/60) | 0.44 | 17/20 | 3/20 |
+| solvability | 93.3% (56/60) | 0.73 | 19/20 | 1/20 |
+| grader_correctness | 93.3% (56/60) | 0.73 | 19/20 | 1/20 |
 
-| 口径 | 结果 |
+| Criterion | Result |
 |---|---:|
 | `remediation_status=kept` | **20/20** |
-| residual label risk | **0/20** |
-| solvability / grader majority-fail | 各 **1/20**（记录在案，不标 residual） |
+| Residual label risk | **0/20** |
+| Solvability / grader majority-fail | **1/20** each (logged; not labeled residual) |
 
-不要把单维偶发分歧写成“200 题中有 x% 不真实/不可用”。
-
----
-
-## 5. Human–grader
-
-agreement `269/300`，κ=`0.61`，family-gap=`8.0%`（`human_grader_item_level.csv` 可复算）。
+Do not interpret rare single-dimension disagreements as evidence that “x% of the 200-set is unrealistic or unusable.”
 
 ---
 
-## 6. Time-limited human baseline
+## 5. Human–Grader Agreement
 
-| 设置 | Pass@1 | 中位耗时 |
+Agreement `269/300`, Fleiss' κ=`0.61`, max anonymized family gap=`8.0%` (recomputable from `human_grader_item_level.csv`).
+
+---
+
+## 6. Time-Limited Human Baseline
+
+| Setting | Pass@1 | Median time |
 |---|---:|---:|
-| CLI | 10.0%（9/90） | 12.0 min |
-| CLI+GUI | 23.3%（7/30） | 10.1 min |
+| CLI | 10.0% (9/90) | 12.0 min |
+| CLI+GUI | 23.3% (7/30) | 10.1 min |
 
-构造期 human-verified ≠ 本 baseline（见 `human_baseline_protocol.md`）。
+Construction-time human verification is **not** the same protocol as this baseline (see `human_baseline_protocol.md`).
 
 ---
 
-## 7. 复算
+## 7. Recomputation
 
 ```bash
-cd claw-anything_rebuttal/audit
+cd audit
 python3 verify_audit_raw_counts.py
 ```
