@@ -1,0 +1,3 @@
+setting,unique_tasks,num_experts,total_attempts,successful_attempts,pass_rate_reported,median_time_min,median_recomputable_from_attempts
+CLI,30,3,90,9,10.0%,12.0,true
+CLI+GUI,10,3,30,7,23.3%,10.1,true

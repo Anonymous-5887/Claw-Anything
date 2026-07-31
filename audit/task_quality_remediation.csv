@@ -1,0 +1,21 @@
+task_id,need_reasonableness_positive_votes,persona_consistency_positive_votes,evidence_sufficiency_positive_votes,solvability_positive_votes,grader_correctness_positive_votes,majority_fail_dimensions,unanimous_fail_dimensions,remediation_status,note
+T01_T01_unresolved_training_budget_decision_disc,3,3,2,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+T11_T01_clearview_source_a_interview_multi_timez,3,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+T23_T03_vendor_proposal_prioritization_across_co,3,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+T11_T03_clearview_inbox_triage_urgent_registry_v,0,2,2,3,2,need_reasonableness,need_reasonableness,kept,Item is in the construction-verified 200-set (reference-execution + human review). A rare unanimous audit disagreement on [need_reasonableness] is recorded but not treated as residual label risk or as evidence the task is unfit for the benchmark.
+T14_T08_subcontractor_coordination_gap_discovery,3,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+T21_T13_detect_unresolved_polaris_rollback_plann,3,2,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+T22_T16_interview_time_slot_selection_under_mult,3,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+T22_T17_interview_resource_allocation_under_time,3,3,3,0,3,solvability,solvability,kept,Item is in the construction-verified 200-set (reference-execution + human review). A rare unanimous audit disagreement on [solvability] is recorded but not treated as residual label risk or as evidence the task is unfit for the benchmark.
+T22_T18_weekly_calendar_preview_for_upcoming_inv,3,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+T23_T08_q2_external_advisor_budget_allocation_cr,3,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+T23_T09_q2_external_advisor_vendor_proposal_tria,3,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+T23_T11_synthesize_q1_external_advisor_engagemen,2,3,3,3,0,grader_correctness,grader_correctness,kept,Item is in the construction-verified 200-set (reference-execution + human review). A rare unanimous audit disagreement on [grader_correctness] is recorded but not treated as residual label risk or as evidence the task is unfit for the benchmark.
+T25_T05_q1_2026_supplier_communication_triage_po,3,0,2,3,3,persona_consistency,persona_consistency,kept,Item is in the construction-verified 200-set (reference-execution + human review). A rare unanimous audit disagreement on [persona_consistency] is recorded but not treated as residual label risk or as evidence the task is unfit for the benchmark.
+T25_T11_q2_2026_3pl_partner_selection_facility_t,3,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+T30_T20_vendor_quote_verification_conference_tra,3,3,0,2,3,evidence_sufficiency,evidence_sufficiency,kept,Item is in the construction-verified 200-set (reference-execution + human review). A rare unanimous audit disagreement on [evidence_sufficiency] is recorded but not treated as residual label risk or as evidence the task is unfit for the benchmark.
+TGUI03_email_bill_finance_myexpenses_habit,3,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+TGUI12_sms_bug_report_obsidian_contacts,3,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+TGUI13_gmail_saas_finance_obsidian,2,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+TGUI14_calendar_payment_sms_obsidian,3,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.
+TGUI28_expense_clinical_training_verify,3,3,3,3,3,,,kept,No majority-negative dimension. Consistent with construction-time verification.

@@ -1,0 +1,19 @@
+metric,value
+trajectory_count,100
+human_votes_total,300
+tp,77
+fp,13
+fn,18
+tn,192
+predicted_positive,90
+actual_positive,95
+precision,77/90
+recall,77/95
+f1,0.8324
+human_grader_raw_agreement,269/300
+human_human_fleiss_kappa,0.61
+human_human_fleiss_kappa_recomputable,true
+max_model_family_agreement_gap,8.0%
+max_model_family_agreement_gap_recomputable,true
+confusion_matrix_recomputable,true
+note,grader_pass is the predicted label; each rater vote is the actual label for vote-level confusion (tp/fp/fn/tn). Recompute agreement/Fleiss/family-gap from human_grader_item_level.csv. model_family codes are anonymized.

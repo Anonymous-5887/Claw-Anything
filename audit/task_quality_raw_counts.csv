@@ -1,0 +1,6 @@
+dimension,sample_tasks,num_raters,pass_votes,total_votes,positive_judgment_rate,fleiss_kappa
+need_reasonableness,20,3,55,60,91.7%,0.56
+persona_consistency,20,3,55,60,91.7%,0.56
+evidence_sufficiency,20,3,54,60,90.0%,0.44
+solvability,20,3,56,60,93.3%,0.73
+grader_correctness,20,3,56,60,93.3%,0.73
