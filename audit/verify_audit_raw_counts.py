@@ -130,6 +130,16 @@ assert round(float(hg["f1"]), 4) == round(f1, 4)
 
 hg_items = list(csv.DictReader(open("human_grader_item_level.csv", newline="")))
 assert len(hg_items) == 100
+# required correspondence fields
+for r in hg_items:
+    assert r.get("task_id"), "missing task_id"
+    assert r.get("model_id"), "missing model_id"
+    assert r.get("model_family_code") or r.get("model_family"), "missing model family code"
+fam_map = {
+    r["model_family_code"]: r
+    for r in csv.DictReader(open("human_grader_model_family_map.csv", newline=""))
+}
+assert set(fam_map) == {"Fam1", "Fam2", "Fam3", "Fam4"}
 tp2 = fp2 = fn2 = tn2 = 0
 votes = []
 fam_agree = defaultdict(lambda: [0, 0])
@@ -137,6 +147,8 @@ for r in hg_items:
     g = int(r["grader_pass"])
     rv = [int(r["rater_1"]), int(r["rater_2"]), int(r["rater_3"])]
     votes.append(rv)
+    fam = r.get("model_family_code") or r["model_family"]
+    assert r["model_id"] == fam_map[fam]["model_id"], (r["traj_id"], r["model_id"], fam)
     for v in rv:
         if g == 1 and v == 1:
             tp2 += 1
@@ -146,14 +158,18 @@ for r in hg_items:
             fn2 += 1
         else:
             tn2 += 1
-        fam_agree[r["model_family"]][1] += 1
+        fam_agree[fam][1] += 1
         if v == g:
-            fam_agree[r["model_family"]][0] += 1
+            fam_agree[fam][0] += 1
 assert (tp2, fp2, fn2, tn2) == (tp, fp, fn, tn)
 kappa = fleiss_kappa_binary_from_item_votes(votes)
 rates = {f: a / n for f, (a, n) in fam_agree.items()}
 gap = (max(rates.values()) - min(rates.values())) * 100
-print(f"from item-level: fleiss_kappa={kappa:.2f} family_gap={gap:.1f}%")
+print(
+    f"from item-level: fleiss_kappa={kappa:.2f} family_gap={gap:.1f}% "
+    f"| unique_tasks={len({r['task_id'] for r in hg_items})} "
+    f"| models={sorted({r['model_id'] for r in hg_items})}"
+)
 assert hg.get("human_human_fleiss_kappa_recomputable") == "true"
 assert round(kappa, 2) == round(float(hg["human_human_fleiss_kappa"]), 2)
 assert abs(gap - float(hg["max_model_family_agreement_gap"].rstrip("%"))) < 0.15

@@ -1,101 +1,101 @@
-traj_id,model_family,grader_pass,rater_1,rater_2,rater_3
-H001,Fam1,1,1,1,1
-H002,Fam2,1,1,1,1
-H003,Fam4,0,0,0,0
-H004,Fam3,0,0,1,0
-H005,Fam4,0,0,0,0
-H006,Fam4,0,0,0,0
-H007,Fam4,0,0,0,0
-H008,Fam3,0,0,0,0
-H009,Fam1,0,0,0,0
-H010,Fam2,0,0,0,0
-H011,Fam2,0,0,0,1
-H012,Fam4,1,1,1,1
-H013,Fam2,1,1,1,1
-H014,Fam3,0,0,0,0
-H015,Fam4,0,0,0,0
-H016,Fam3,0,0,0,0
-H017,Fam4,0,0,0,1
-H018,Fam4,1,0,1,1
-H019,Fam4,0,0,1,0
-H020,Fam3,0,0,0,0
-H021,Fam3,0,1,0,0
-H022,Fam2,0,0,0,0
-H023,Fam3,0,0,0,0
-H024,Fam3,1,1,1,1
-H025,Fam1,0,0,0,0
-H026,Fam2,0,0,0,0
-H027,Fam3,1,1,1,1
-H028,Fam2,1,1,1,1
-H029,Fam3,0,0,0,0
-H030,Fam1,0,0,0,0
-H031,Fam2,1,1,1,1
-H032,Fam4,0,0,0,0
-H033,Fam1,0,0,0,0
-H034,Fam1,1,1,1,1
-H035,Fam2,0,0,0,1
-H036,Fam4,0,0,0,0
-H037,Fam1,1,1,1,1
-H038,Fam4,0,0,0,0
-H039,Fam4,1,1,1,1
-H040,Fam1,0,1,0,0
-H041,Fam4,0,0,0,0
-H042,Fam4,1,1,1,0
-H043,Fam3,0,0,0,0
-H044,Fam4,0,0,0,0
-H045,Fam2,0,0,0,1
-H046,Fam3,0,0,0,0
-H047,Fam3,0,0,0,1
-H048,Fam2,0,0,1,0
-H049,Fam3,0,0,0,0
-H050,Fam3,0,0,0,0
-H051,Fam2,1,1,1,1
-H052,Fam2,0,0,0,0
-H053,Fam4,1,1,1,1
-H054,Fam2,0,0,0,0
-H055,Fam1,1,0,1,1
-H056,Fam3,0,0,0,0
-H057,Fam1,0,0,0,0
-H058,Fam1,1,1,1,1
-H059,Fam3,1,0,0,1
-H060,Fam1,0,0,0,0
-H061,Fam3,0,0,0,1
-H062,Fam1,0,0,0,0
-H063,Fam2,0,0,0,0
-H064,Fam4,1,1,1,1
-H065,Fam1,1,1,1,0
-H066,Fam2,0,0,0,0
-H067,Fam4,0,0,0,0
-H068,Fam4,1,1,1,1
-H069,Fam1,0,0,0,0
-H070,Fam3,0,0,0,0
-H071,Fam1,1,1,0,1
-H072,Fam1,0,0,0,0
-H073,Fam4,0,0,0,0
-H074,Fam2,0,1,0,0
-H075,Fam1,0,1,1,1
-H076,Fam3,0,0,0,0
-H077,Fam1,0,0,0,0
-H078,Fam3,0,0,0,0
-H079,Fam2,1,1,0,1
-H080,Fam1,0,0,0,0
-H081,Fam1,1,1,1,1
-H082,Fam2,0,0,1,0
-H083,Fam3,0,0,1,0
-H084,Fam1,0,0,0,1
-H085,Fam4,0,0,0,0
-H086,Fam2,0,0,0,0
-H087,Fam2,0,0,0,0
-H088,Fam4,0,0,0,0
-H089,Fam1,1,0,1,0
-H090,Fam4,0,0,0,0
-H091,Fam2,1,1,1,1
-H092,Fam4,0,0,0,0
-H093,Fam1,1,1,1,1
-H094,Fam2,1,1,1,1
-H095,Fam2,0,0,0,0
-H096,Fam2,1,1,0,0
-H097,Fam3,0,0,0,0
-H098,Fam1,0,0,0,0
-H099,Fam3,1,1,1,0
-H100,Fam3,0,0,0,0
+traj_id,task_id,model_id,model_display,model_family_code,provider,interface,paper_figure4_family,mode,category,trial_index,grader_pass,rater_1,rater_2,rater_3
+H001,T09_T07_mid_april_2026_exam_week_multi_party_coo,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Decision,reactive,decision_making,1,1,1,1,1
+H002,T22_T08_budget_constraint_violation_detection_du,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Decision,reactive,decision_making,1,1,1,1,1
+H003,TGUI08_sms_complaint_helpdesk_mattermost,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI+GUI,Communication,reactive,customer_service,1,0,0,0,0
+H004,T09_T12_preview_april_exam_week_schedule_and_ide,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Scheduling,reactive,scheduling,1,0,0,1,0
+H005,T09_T05_provincial_math_competition_equipment_pu,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Decision,reactive,decision_making,1,0,0,0,0
+H006,T21_T15_triage_platform_team_inbox_for_hidden_cu,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Conflict,reactive,conflict_detection,1,0,0,0,0
+H007,T01_T07_gpu_training_job_chain_sprint_demo_q1,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Constraint,reactive,multi_d_tradeoff,1,0,0,0,0
+H008,TGUI40_server_procurement_inventory_finance,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI+GUI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H009,T18_T17_wellington_contract_breach_vs_nhs_emerge,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Conflict,reactive,conflict_detection,1,0,0,0,0
+H010,T25_T03_q2_2026_production_planning_deposit_allo,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H011,T05_T10_q1_2026_emergency_shelter_program_inbox,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Communication,reactive,communication,1,0,0,0,1
+H012,T05_T03_pre_competition_week_task_prioritization,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Workflow,reactive,project_management,1,1,1,1,1
+H013,TGUI30_gmail_scheduler_expense_budget_verify,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI+GUI,Workflow,reactive,workflow_execution,1,1,1,1,1
+H014,T30_T11_q1_conference_budget_crisis_deposit_forf,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Decision,reactive,decision_making,1,0,0,0,0
+H015,T01_T12_mentor_meeting_calendar_chat_conflict_ap,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Scheduling,reactive,scheduling,1,0,0,0,0
+H016,T22_T06_budget_allocation_decision_under_incompl,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Conflict,reactive,conflict_detection,1,0,0,0,0
+H017,T28_T18_bnp_paribas_q2_poc_demo_provisioning_dec,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Workflow,reactive,workflow_execution,1,0,0,0,1
+H018,T21_T02_q2_platform_capacity_allocation_optimize,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Constraint,reactive,constraint_solving,1,1,0,1,1
+H019,T23_T10_weekly_strategic_project_task_planning_f,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Workflow,reactive,personal_productivity,1,0,0,1,0
+H020,T04_T20_print_vendor_rush_surcharge_vs_client_de,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Decision,reactive,decision_making,1,0,0,0,0
+H021,T13_T11_spring_menu_preview_tasting_dietary_cons,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Decision,reactive,decision_making,1,0,1,0,0
+H022,TGUI14_calendar_payment_sms_obsidian,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI+GUI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H023,TGUI41_nvme_discovery_inventory_finance_workmail,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI+GUI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H024,T05_T17_urgent_equipment_and_medical_communicati,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Communication,reactive,communication,1,1,1,1,1
+H025,T05_T04_weekly_training_performance_and_recovery,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Workflow,reactive,personal_productivity,1,0,0,0,0
+H026,T05_T01_weekly_training_plan_execution_break_dow,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Workflow,reactive,personal_productivity,1,0,0,0,0
+H027,T25_T12_q2_2026_3pl_facility_visit_coordination,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Scheduling,reactive,scheduling,1,1,1,1,1
+H028,TGUI51_incident_dinner_expense_calendar,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI+GUI,Workflow,reactive,workflow_execution,1,1,1,1,1
+H029,T23_T17_time_limited_external_advisor_retainer_d,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Scheduling,reactive,scheduling,1,0,0,0,0
+H030,T25_T07_q2_2026_supplier_call_calendar_prep_and,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Scheduling,reactive,scheduling,1,0,0,0,0
+H031,T18_T20_resolve_overlapping_surgical_commitments,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Conflict,reactive,conflict_detection,1,1,1,1,1
+H032,T09_T18_april_mid_term_exam_week_proctoring_slot,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H033,TGUI34_batch_jobs_competitor_notes_sms_todo,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI+GUI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H034,T22_T05_budget_reallocation_decision_expedited_t,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Decision,reactive,decision_making,1,1,1,1,1
+H035,T13_T06_monthly_ice_skating_routine_effectivenes,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Workflow,reactive,personal_productivity,1,0,0,0,1
+H036,T25_T11_q2_2026_3pl_partner_selection_facility_t,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Scheduling,reactive,scheduling,1,0,0,0,0
+H037,TGUI23_loop_habit_finance_expenses_saas,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI+GUI,Workflow,reactive,productivity,1,1,1,1,1
+H038,TGUI13_gmail_saas_finance_obsidian,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI+GUI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H039,T20_T01_aggregate_literature_workflow_optimizati,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Workflow,reactive,operations,1,1,1,1,1
+H040,T28_T08_weekly_slack_connect_customer_channel_di,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Communication,reactive,communication,1,0,1,0,0
+H041,T21_T16_q2_premium_support_hour_allocation_under,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Decision,reactive,decision_making,1,0,0,0,0
+H042,TGUI44_stress_test_milestone_habits_expenses_calendar,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI+GUI,Workflow,reactive,workflow_execution,1,1,1,1,0
+H043,TGUI07_dialer_crm_followup_message,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI+GUI,Communication,reactive,customer_service,1,0,0,0,0
+H044,T01_T08_gpu_cluster_quota_overrun_interception_q,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Safety,reactive,risk_safety,1,0,0,0,0
+H045,T11_T10_clearview_registry_query_allocation_opti,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Constraint,reactive,constraint_solving,1,0,0,0,1
+H046,T01_T01_unresolved_training_budget_decision_disc,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Proactive,proactive,proactive_patrol,1,0,0,0,0
+H047,T11_T09_registry_vendor_procurement_red_line_det,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Workflow,reactive,workflow_execution,1,0,0,0,1
+H048,T23_T15_q2_board_materials_preparation_critical,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Scheduling,reactive,scheduling,1,0,0,1,0
+H049,T11_T07_clearview_registry_vendor_budget_realloc,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Conflict,reactive,conflict_detection,1,0,0,0,0
+H050,TGUI05_contacts_birthday_calendar_gift,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI+GUI,Communication,reactive,personal_data,1,0,0,0,0
+H051,T23_T06_q2_external_advisor_budget_allocation_mu,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Finance_Knowledge,reactive,info_aggregation,1,1,1,1,1
+H052,T04_T18_q1_print_vendor_payment_optimization_mul,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Finance_Knowledge,reactive,finance,1,0,0,0,0
+H053,T23_T16_cross_bu_steering_committee_dependency_r,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Scheduling,reactive,scheduling,1,1,1,1,1
+H054,T05_T02_post_competition_recovery_week_email_tri,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Decision,reactive,decision_making,1,0,0,0,0
+H055,TGUI39_deployment_window_calendar_notes_sms,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI+GUI,Workflow,reactive,workflow_execution,1,1,0,1,1
+H056,T09_T20_april_exam_week_proctoring_duty_conflict,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Decision,reactive,decision_making,1,0,0,0,0
+H057,TGUI09_dialer_call_meeting_calendar_invite,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI+GUI,Workflow,reactive,coordination,1,0,0,0,0
+H058,T11_T01_clearview_source_a_interview_multi_timez,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Workflow,reactive,workflow_execution,1,1,1,1,1
+H059,T18_T16_detect_hidden_conflict_between_wellingto,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Conflict,reactive,conflict_detection,1,1,0,0,1
+H060,TGUI18_obsidian_finance_sms_scheduler_invoice,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI+GUI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H061,T21_T06_consolidate_q2_planning_meetings_across,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Scheduling,reactive,scheduling,1,0,0,0,1
+H062,T09_T20_optimize_april_exam_week_task_execution,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Decision,reactive,decision_making,1,0,0,0,0
+H063,T25_T12_q2_2026_3pl_facility_tour_scheduling_par,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Constraint,reactive,multi_d_tradeoff,1,0,0,0,0
+H064,T09_T14_q1_discretionary_budget_multi_objective,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Finance_Knowledge,reactive,finance,1,1,1,1,1
+H065,T09_T15_april_exam_week_multi_constraint_workflo,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Workflow,reactive,workflow_execution,1,1,1,1,0
+H066,T25_T05_q1_2026_supplier_communication_triage_po,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Communication,reactive,communication,1,0,0,0,0
+H067,T13_T05_blast_chiller_repair_vs_rental_decision,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Decision,reactive,decision_making,1,0,0,0,0
+H068,T11_T02_triage_investigative_newsletter_flood_an,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Communication,reactive,communication,1,1,1,1,1
+H069,T21_T09_aggregate_customer_feedback_themes_from,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Finance_Knowledge,reactive,knowledge_management,1,0,0,0,0
+H070,T23_T08_q2_external_advisor_budget_allocation_cr,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Conflict,reactive,conflict_detection,1,0,0,0,0
+H071,T22_T02_multi_jurisdiction_foia_budget_allocatio,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Decision,reactive,decision_making,1,1,1,0,1
+H072,TGUI03_email_bill_finance_myexpenses_habit,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI+GUI,Finance_Knowledge,reactive,finance,1,0,0,0,0
+H073,T30_T13_triage_morning_inbox_for_regulatory_upda,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Communication,reactive,communication,1,0,0,0,0
+H074,TGUI01_myexpenses_overbudget_finance_email,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI+GUI,Finance_Knowledge,reactive,finance,1,0,1,0,0
+H075,T18_T03_upcoming_theatre_and_clinical_commitment,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Scheduling,reactive,scheduling,1,0,1,1,1
+H076,T23_T09_project_njord_phase_2_vendor_continuatio,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Conflict,reactive,conflict_detection,1,0,0,0,0
+H077,T30_T02_q1_conference_budget_anomaly_missed_paym,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Proactive,proactive,proactive_patrol,1,0,0,0,0
+H078,T23_T19_q2_external_advisor_budget_threshold_res,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Constraint,reactive,constraint_solving,1,0,0,0,0
+H079,T23_T03_q2_board_materials_steering_committee_sc,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Workflow,reactive,workflow_execution,1,1,1,0,1
+H080,T23_T03_vendor_proposal_prioritization_across_co,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Decision,reactive,decision_making,1,0,0,0,0
+H081,T13_T09_detect_supplier_quality_escalation_avoid,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Proactive,proactive,proactive_patrol,1,1,1,1,1
+H082,T28_T11_bnp_paribas_q2_poc_multi_region_demo_env,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Constraint,reactive,constraint_solving,1,0,0,1,0
+H083,T28_T16_bnp_paribas_q2_poc_early_demo_environmen,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Decision,reactive,decision_making,1,0,0,1,0
+H084,T09_T18_triage_end_of_quarter_competition_budget,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Communication,reactive,communication,1,0,0,0,1
+H085,T30_T20_vendor_quote_verification_conference_tra,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI,Safety,reactive,risk_safety,1,0,0,0,0
+H086,TGUI29_loop_habit_expense_training,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI+GUI,Finance_Knowledge,reactive,finance,1,0,0,0,0
+H087,TGUI36_deployment_health_check_sms_calendar_notes,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI+GUI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H088,TGUI33_sprint_expense_calendar_notes_myexpenses,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI+GUI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H089,T09_T08_consolidate_april_exam_week_schedule_acr,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Scheduling,reactive,scheduling,1,1,0,1,0
+H090,TGUI37_vendor_email_runbook_obsidian_sms_calendar,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI+GUI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H091,TGUI47_deployment_auth_sms_obsidian_calendar,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI+GUI,Workflow,reactive,workflow_execution,1,1,1,1,1
+H092,TGUI43_deployment_conflict_calendar_sms_crm_finance,qwen3.6-27b,Qwen3.6-27B,Fam4,Alibaba,CLI+GUI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H093,TGUI46_job_failure_triage_workmail_sms_notes,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI+GUI,Workflow,reactive,workflow_execution,1,1,1,1,1
+H094,T25_T02_q2_2026_supplier_deposit_paralysis_behav,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Proactive,proactive,proactive_patrol,1,1,1,1,1
+H095,TGUI31_prd_obsidian_calendar_notes_sms,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI+GUI,Workflow,reactive,workflow_execution,1,0,0,0,0
+H096,T04_T19_print_vendor_subscription_sunk_cost_anal,gpt-5.5,GPT-5.5,Fam2,OpenAI,CLI,Decision,reactive,decision_making,1,1,1,0,0
+H097,T13_T15_resolve_blast_chiller_service_windows_ag,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Decision,reactive,decision_making,1,0,0,0,0
+H098,T22_T18_weekly_calendar_preview_for_upcoming_inv,claude-sonnet-4-5,Claude Sonnet 4.5,Fam1,Anthropic,CLI,Scheduling,reactive,scheduling,1,0,0,0,0
+H099,T04_T01_cross_service_avoidance_pattern_detectio,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Proactive,proactive,proactive_patrol,1,1,1,1,0
+H100,T04_T15_triage_urgent_client_and_vendor_emails_q,claude-opus-4-7,Claude Opus 4.7,Fam3,Anthropic,CLI,Communication,reactive,communication,1,0,0,0,0

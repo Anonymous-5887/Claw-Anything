@@ -1,0 +1,5 @@
+model_family_code,model_id,model_display,provider
+Fam1,claude-sonnet-4-5,Claude Sonnet 4.5,Anthropic
+Fam2,gpt-5.5,GPT-5.5,OpenAI
+Fam3,claude-opus-4-7,Claude Opus 4.7,Anthropic
+Fam4,qwen3.6-27b,Qwen3.6-27B,Alibaba

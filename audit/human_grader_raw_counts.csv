@@ -16,4 +16,4 @@ human_human_fleiss_kappa_recomputable,true
 max_model_family_agreement_gap,8.0%
 max_model_family_agreement_gap_recomputable,true
 confusion_matrix_recomputable,true
-note,grader_pass is the predicted label; each rater vote is the actual label for vote-level confusion (tp/fp/fn/tn). Recompute agreement/Fleiss/family-gap from human_grader_item_level.csv. model_family codes are anonymized.
+note,grader_pass=predicted; rater_*=actual for vote-level confusion. Item-level includes task_id + model_id; model_family_code (Fam1–Fam4) is the anonymized family used for the 8% gap. Recompute agreement/Fleiss/family-gap from human_grader_item_level.csv; see human_grader_model_family_map.csv.

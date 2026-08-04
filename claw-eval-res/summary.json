@@ -1,0 +1,65 @@
+{
+  "qwen3.5-27B_batch_results.json": {
+    "path": "/home/yusong.lin/general_bench/claw-anything_rebuttal/claw-eval-res/qwen3.5-27B_batch_results.json",
+    "total": 161,
+    "errored": 45,
+    "n_tasks": 116,
+    "pass_at_1": 0.6609195402298851,
+    "pass_at_3": 0.7068965517241379,
+    "pass_hat_3": 0.6120689655172413,
+    "n_pass_at_1_trials": 230,
+    "n_trials": 348,
+    "n_pass_at_3": 82,
+    "n_pass_hat_3": 71,
+    "pass_at_1_pct": 66.1,
+    "pass_at_3_pct": 70.7,
+    "pass_hat_3_pct": 61.2
+  },
+  "ours_batch_results.json": {
+    "path": "/home/yusong.lin/general_bench/claw-anything_rebuttal/claw-eval-res/ours_batch_results.json",
+    "total": 160,
+    "errored": 29,
+    "n_tasks": 131,
+    "pass_at_1": 0.6870229007633588,
+    "pass_at_3": 0.7251908396946565,
+    "pass_hat_3": 0.648854961832061,
+    "n_pass_at_1_trials": 270,
+    "n_trials": 393,
+    "n_pass_at_3": 95,
+    "n_pass_hat_3": 85,
+    "pass_at_1_pct": 68.7,
+    "pass_at_3_pct": 72.5,
+    "pass_hat_3_pct": 64.9
+  },
+  "intersection": {
+    "n_tasks": 99,
+    "models": {
+      "qwen3.5-27B_batch_results.json": {
+        "n_tasks": 99,
+        "pass_at_1": 0.696969696969697,
+        "pass_at_3": 0.7373737373737373,
+        "pass_hat_3": 0.6464646464646465,
+        "n_pass_at_1_trials": 207,
+        "n_trials": 297,
+        "n_pass_at_3": 73,
+        "n_pass_hat_3": 64,
+        "pass_at_1_pct": 69.7,
+        "pass_at_3_pct": 73.7,
+        "pass_hat_3_pct": 64.6
+      },
+      "ours_batch_results.json": {
+        "n_tasks": 99,
+        "pass_at_1": 0.7070707070707071,
+        "pass_at_3": 0.7474747474747475,
+        "pass_hat_3": 0.6666666666666666,
+        "n_pass_at_1_trials": 210,
+        "n_trials": 297,
+        "n_pass_at_3": 74,
+        "n_pass_hat_3": 66,
+        "pass_at_1_pct": 70.7,
+        "pass_at_3_pct": 74.7,
+        "pass_hat_3_pct": 66.7
+      }
+    }
+  }
+}
